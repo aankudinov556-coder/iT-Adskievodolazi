@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Адские водолазы — тонем в вашем проекте, но деплоим. Сайты, чат джбт и кибербезопасность на стикерах.">
+    <title>Адские водолазы — тонем, но работаем</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="bg-glow" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- ======= HEADER ======= -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#top" class="logo" aria-label="Адские водолазы — на главную">
+                <svg class="logo__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="lg1" x1="0" y1="0" x2="40" y2="40">
+                            <stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/>
+                        </linearGradient>
+                    </defs>
+                    <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#lg1)" fill-opacity="0.15" stroke="url(#lg1)" stroke-width="2"/>
+                    <path d="M14 14l-6 6 6 6M26 14l6 6-6 6M22 11l-4 18" stroke="url(#lg1)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="logo__text">Адские<span class="logo__dot">.</span>водолазы</span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Основная навигация">
+                <a href="#services" class="nav__link">Услуги</a>
+                <a href="#pricing" class="nav__link">Тарифы</a>
+                <a href="#order" class="nav__link">Заявка</a>
+                <a href="#order" class="btn btn--primary nav__cta">Утопить проект</a>
+            </nav>
+
+            <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- ======= HERO ======= -->
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <span class="chip hero__chip">
+                        <span class="chip__dot"></span> ИТ-студия, которая тонет первой
+                    </span>
+                    <h1 class="hero__title">
+                        Разрабатываем. <span class="grad">Тонем.</span><br>
+                        Всплываем <span class="grad">в дедлайн.</span>
+                    </h1>
+                    <p class="hero__subtitle">
+                        «Адские водолазы» — сайты, боты и кибербезопасность на стикерах.
+                        Если что-то пойдёт не так — мы утонем первыми, чтобы вы не заметили.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#order" class="btn btn--primary btn--lg">Утопить мой проект</a>
+                        <a href="#services" class="btn btn--ghost btn--lg">Что вы умеете
+                            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                    <ul class="hero__stats">
+                        <li><strong data-counter="228">0</strong><span>проектов сдано</span></li>
+                        <li><strong data-counter="67">0</strong><span>лет в разработке</span></li>
+                        <li><strong data-counter="52">0</strong><span>% клиентов довольны</span></li>
+                        <li><strong class="hero__stat-dead">поддержка не работает</strong><span>но мы обещали</span></li>
+                    </ul>
+                </div>
+
+                <div class="hero__visual">
+                    <div class="terminal" role="img" aria-label="Окно терминала с абсурдом">
+                        <div class="terminal__bar">
+                            <span class="terminal__dots"><i></i><i></i><i></i></span>
+                            <span class="terminal__title">bash — vodolaz@hell: ~/dno</span>
+                        </div>
+                        <div class="terminal__body">
+                            <div class="terminal__line"><span class="terminal__prompt">$</span> git push --force --no-safety</div>
+                            <div class="terminal__line terminal__out">> успех: прод теперь стажёр</div>
+                            <div class="terminal__line terminal__out">$ чат джбт, работай</div>
+                            <div class="terminal__line terminal__out">> чат джбт: работаю, родненький</div>
+                            <div class="terminal__line terminal__out">$ site.start()</div>
+                            <div class="terminal__line terminal__out">> Сайт: работает</div>
+                            <div class="terminal__line terminal__out">> Дизайн: в пейнте</div>
+                            <div class="terminal__line terminal__out">> Безопасность: стикер на месте</div>
+                            <div class="terminal__line terminal__out">> Проверено мемами: 228%</div>
+                            <div class="terminal__line terminal__typed"><span class="terminal__prompt">$</span> <span id="typing"></span><span class="terminal__cursor"></span></div>
+                        </div>
+                    </div>
+                    <div class="hero-memes">
+                        <figure class="meme-card hero-meme" data-title="«JSON Statham»">
+                            <img src="assets/memes/meme-json-statham.jpg" alt="Мем: JSON Statham">
+                            <figcaption>наш техлид по пятницам</figcaption>
+                        </figure>
+                        <figure class="meme-card hero-meme" data-title="«Оценка сроков»">
+                            <img src="assets/memes/meme-18-midwit.jpg" alt="Мем: срок неделя, реальность 3 месяца, говорим всё по плану">
+                        </figure>
+                    </div>
+                    <div class="hero__badge hero__badge--1">прод упал</div>
+                    <div class="hero__badge hero__badge--2">перезагрузка лечит всё</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= MARQUEE ======= -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee__track">
+                <span>Чат джбт</span><i>//</i><span>Кофе</span><i>//</i><span>F5</span><i>//</i>
+                <span>Git push --force</span><i>//</i><span>Прод</span><i>//</i><span>Баги</span><i>//</i>
+                <span>Дедлайн вчера</span><i>//</i><span>Ctrl+Z</span><i>//</i><span>Стикер с паролем</span><i>//</i>
+                <span>Перезагрузка</span><i>//</i><span>Мемы</span><i>//</i><span>Понедельник</span><i>//</i>
+                <span>Чипсы</span><i>//</i><span>Всё работает</span><i>//</i><span>воздухан индерстрис</span><i>//</i>
+                <span>Чат джбт</span><i>//</i><span>Кофе</span><i>//</i><span>F5</span><i>//</i>
+                <span>Git push --force</span><i>//</i><span>Прод</span><i>//</i><span>Баги</span><i>//</i>
+                <span>Дедлайн вчера</span><i>//</i><span>Ctrl+Z</span><i>//</i><span>Стикер с паролем</span><i>//</i>
+                <span>Перезагрузка</span><i>//</i><span>Мемы</span><i>//</i><span>Понедельник</span><i>//</i>
+                <span>Чипсы</span><i>//</i><span>Всё работает</span><i>//</i><span>воздухан индерстрис</span><i>//</i>
+            </div>
+        </div>
+
+        <!-- ======= QUOTE BAR ======= -->
+        <div class="quote-bar" aria-hidden="true">
+            <p id="quote-text">«У настоящего самурая нет цели и пути. Есть только один универсальный ответ: „у меня всё работает“»</p>
+        </div>
+
+        <!-- ======= SERVICES ======= -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="chip">Услуги (шутка)</span>
+                    <h2 class="section__title">Работай, мой <span class="grad">родненький</span> чат джбт</h2>
+                    <p class="section__subtitle">Мы ничего не умеем, но очень стараемся. Цены такие же глупые, как и мы.</p>
+                </div>
+
+                <div class="services">
+                    <article class="service-card reveal">
+                        <div class="service-card__icon service-card__icon--1">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        </div>
+                        <h3 class="service-card__title">Пишем код на коленке</h3>
+                        <p class="service-card__text">Код работает, только пока вы на него смотрите. Не проблема — мы смотрим на него 24/7.</p>
+                        <div class="service-card__meta">от <strong>999 999 ₽</strong></div>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-card__icon service-card__icon--2">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                        </div>
+                        <h3 class="service-card__title">Дизайн в MS Paint</h3>
+                        <p class="service-card__text">Логотип из четырёх цветов, шрифт Comic Sans, отступы на глаз. Шедевр из 2006 года в подарок.</p>
+                        <div class="service-card__meta">от <strong>5 ₽</strong></div>
+                    </article>
+
+                    <figure class="meme-card service-meme reveal" data-title="«Код из ChatGPT»">
+                        <img src="assets/memes/meme-02-chatgpt.jpg" alt="Мем: мой код, чужой код, код из ChatGPT">
+                        <figcaption>частичная капитуляция отдела</figcaption>
+                    </figure>
+
+                    <article class="service-card reveal">
+                        <div class="service-card__icon service-card__icon--3">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                        </div>
+                        <h3 class="service-card__title">Кибербезопасность: стикер</h3>
+                        <p class="service-card__text">Напишем пароль на стикере и приклеим под клавиатуру. Ни один хакер не догадается.</p>
+                        <div class="service-card__meta">от <strong>10 ₽/стикер</strong></div>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-card__icon service-card__icon--4">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a10 10 0 0 0-9.95 9h1.99A8 8 0 0 1 15 4.07V2.2A10.4 10.4 0 0 0 12 2z"/><path d="M19.94 5.12A10.05 10.05 0 0 1 21.95 11H20a8.05 8.05 0 0 0-.95-3.88l.89-.95z"/><circle cx="12" cy="13" r="3"/><path d="M12 19a7 7 0 0 0-7 2h14a7 7 0 0 0-7-2z"/></svg>
+                        </div>
+                        <h3 class="service-card__title">Чат джбт: работай</h3>
+                        <p class="service-card__text">Работай, мой родненький чат джбт. Мы просто нажимаем «сгенерировать» и делаем вид.</p>
+                        <div class="service-card__meta">от <strong>3 ₽</strong></div>
+                    </article>
+
+                    <figure class="meme-card service-meme reveal" data-title="«Из архива студии»">
+                        <img src="assets/memes/meme-20-archive.jpg" alt="Мем из архива студии">
+                        <figcaption>отчёт о работе за месяц</figcaption>
+                    </figure>
+
+                    <article class="service-card reveal">
+                        <div class="service-card__icon service-card__icon--5">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12L4 7.5M12 12v9"/></svg>
+                        </div>
+                        <h3 class="service-card__title">Нажимаем F5 за вас</h3>
+                        <p class="service-card__text">Сайт не работает? Мы нажмём F5. Не помогло — нажмём ещё раз. Перезагрузка лечит всё.</p>
+                        <div class="service-card__meta">от <strong>100 000 ₽/мес</strong></div>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-card__icon service-card__icon--6">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3v5zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3v5z"/></svg>
+                        </div>
+                        <h3 class="service-card__title">Поддержка 24/7/0</h3>
+                        <p class="service-card__text">Отвечаем всем и сразу: «у нас всё работает». Работает ли оно на самом деле — не важно.</p>
+                        <div class="service-card__meta">0 ₽<br><small>(потому что не работает)</small></div>
+                    </article>
+
+                    <figure class="meme-card service-meme reveal" data-title="«Собеседование»">
+                        <img src="assets/memes/meme-16-pooh.jpg" alt="Мем: идёшь на собеседование за 15 000 рублей в месяц">
+                        <figcaption>условия работы у нас</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= PRICING ======= -->
+        <section class="section" id="pricing">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="chip">Тарифы (тоже шутка)</span>
+                    <h2 class="section__title">Сколько денег вы готовы <span class="grad">утопить</span></h2>
+                    <p class="section__subtitle">Цена фиксируется в договоре и не растёт. Как и наш уровень профессионализма.</p>
+                </div>
+
+                <div class="pricing">
+                    <article class="price-card reveal">
+                        <h3 class="price-card__name">Старт</h3>
+                        <div class="price-card__value">от 228 ₽</div>
+                        <p class="price-card__desc">Для тех, кто не жалко.</p>
+                        <ul class="price-card__list">
+                            <li>За вас будет работать чат джбт</li>
+                            <li>Перезагрузка роутера раз в неделю</li>
+                            <li>Стикер с паролем в подарок</li>
+                            <li>Мемы на почту по четвергам</li>
+                        </ul>
+                        <a href="#order" class="btn btn--ghost btn--block">Выбрать Старт</a>
+                    </article>
+
+                    <article class="price-card price-card--featured reveal">
+                        <span class="price-card__flag">Все берут</span>
+                        <h3 class="price-card__name">Бизнес</h3>
+                        <div class="price-card__value">от 666 666 ₽</div>
+                        <p class="price-card__desc">Для компаний, которым не жалко ещё больше.</p>
+                        <ul class="price-card__list">
+                            <li>Чат джбт работает в две смены</li>
+                            <li>Еженедельная перезагрузка всего</li>
+                            <li>Говорим «готово», даже когда не готово</li>
+                            <li>Виновник всегда git</li>
+                            <li>Фирменный кулёк с чипсами</li>
+                        </ul>
+                        <a href="#order" class="btn btn--primary btn--block">Выбрать Бизнес</a>
+                    </article>
+
+                    <article class="price-card reveal">
+                        <h3 class="price-card__name">Энтерпрайз</h3>
+                        <div class="price-card__value">3 души и печенька</div>
+                        <p class="price-card__desc">Для больших задач и больших жертв.</p>
+                        <ul class="price-card__list">
+                            <li>Ставим чат джбт на ваш сервер и идём спать</li>
+                            <li>Выкуп всех стикеров с паролями</li>
+                            <li>Прод работает только по будням</li>
+                            <li>Оплата за строки кода: чем больше строк, тем дороже</li>
+                            <li>Водолазный костюм в комплекте</li>
+                        </ul>
+                        <a href="#order" class="btn btn--ghost btn--block">Утопить в этом тарифе</a>
+                    </article>
+
+                    <figure class="meme-card price-meme reveal" data-title="«Оценка сроков»">
+                        <img src="assets/memes/meme-03-stonks.jpg" alt="Мем: сдача за 2 недели, дедлайн через 2 месяца">
+                        <figcaption>наш прогноз сроков (точный)</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= ORDER FORM ======= -->
+        <section class="section section--order" id="order">
+            <div class="container">
+                <div class="order">
+                    <div class="order__info reveal">
+                        <span class="chip">Заявка</span>
+                        <h2 class="section__title">Оставьте заявку, мы её <span class="grad">утопим</span></h2>
+                        <p class="order__text">
+                            Оставьте заявку — мы на неё даже не посмотрим.
+                            Или сразу пишите в <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a> / на
+                            <a href="mailto:vodolaz@podvodnaya-pochta.ru">водолазную почту</a>.
+                        </p>
+                        <ul class="order__contacts">
+                            <li>
+                                <span class="order__contacts-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </span>
+                                <span><strong>Телефон:</strong> +7 676 767-67-67</span>
+                            </li>
+                            <li>
+                                <span class="order__contacts-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                                </span>
+                                <span><strong>Telegram:</strong> @adskie_vodolazy</span>
+                            </li>
+                            <li>
+                                <span class="order__contacts-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>
+                                </span>
+                                <span><strong>Почта:</strong> vodolaz@podvodnaya-pochta.ru</span>
+                            </li>
+                        </ul>
+                        <div class="order__memes">
+                            <figure class="meme-card order__meme reveal" data-title="«Из архива студии»">
+                                <img src="assets/memes/meme-19-archive.png" alt="Мем из архива студии">
+                                <figcaption>деплой прошёл по плану</figcaption>
+                            </figure>
+                            <figure class="meme-card order__meme reveal" data-title="«У меня всё работает»">
+                                <img src="assets/memes/meme-17-kermit.jpg" alt="Мем: прод горит, у меня всё работает">
+                                <figcaption>наша поддержка</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <form class="form reveal" id="order-form" novalidate>
+                        <div class="form__row">
+                            <div class="form__field">
+                                <label class="form__label" for="f-name">Ваше имя *</label>
+                                <input class="form__input" type="text" id="f-name" name="name" placeholder="Водолаз Водолазович" required autocomplete="name">
+                                <span class="form__error" data-error-for="f-name"></span>
+                            </div>
+                            <div class="form__field">
+                                <label class="form__label" for="f-contact">Telegram / Email / Телефон *</label>
+                                <input class="form__input" type="text" id="f-contact" name="contact" placeholder="@rodnoy_chat_gbt" required autocomplete="off">
+                                <span class="form__error" data-error-for="f-contact"></span>
+                            </div>
+                        </div>
+
+                        <div class="form__row">
+                            <div class="form__field">
+                                <label class="form__label" for="f-service">Услуга *</label>
+                                <select class="form__input" id="f-service" name="service" required>
+                                    <option value="" selected disabled>Выберите услугу</option>
+                                    <option>Пишем код на коленке</option>
+                                    <option>Дизайн в MS Paint</option>
+                                    <option>Кибербезопасность: стикер</option>
+                                    <option>Чат джбт: работай</option>
+                                    <option>Нажимаем F5 за вас</option>
+                                    <option>Поддержка 24/7/0</option>
+                                    <option>Другое (ничего не понял, но плачу)</option>
+                                </select>
+                                <span class="form__error" data-error-for="f-service"></span>
+                            </div>
+                            <div class="form__field">
+                                <label class="form__label" for="f-budget">Бюджет</label>
+                                <select class="form__input" id="f-budget" name="budget">
+                                    <option value="" selected disabled>Сколько не жалко</option>
+                                    <option>3 рубля и надежда</option>
+                                    <option>228 ₽</option>
+                                    <option>666 666 ₽</option>
+                                    <option>3 души и печенька</option>
+                                    <option>Вся зарплата</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form__field">
+                            <label class="form__label" for="f-desc">Опишите задачу *</label>
+                            <textarea class="form__input form__textarea" id="f-desc" name="desc" rows="4" placeholder="Хочу сайт. Не знаю зачем. Но хочу." required></textarea>
+                            <span class="form__error" data-error-for="f-desc"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--lg btn--block form__submit" id="form-submit">
+                            <span class="form__submit-label">Утопить заявку</span>
+                            <span class="form__submit-spinner" aria-hidden="true"></span>
+                        </button>
+
+                        <p class="form__status" id="form-status" role="status"></p>
+                        <p class="form__note">Нажимая кнопку, вы соглашаетесь с тем, что мы ничего не прочитаем. Это имитация отправки. Как и вся наша работа. Работает? По ТЗ? В чём проблема?</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#top" class="logo" aria-label="Адские водолазы — наверх">
+                    <svg class="logo__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                        <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#lg1)" fill-opacity="0.15" stroke="url(#lg1)" stroke-width="2"/>
+                        <path d="M14 14l-6 6 6 6M26 14l6 6-6 6M22 11l-4 18" stroke="url(#lg1)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="logo__text">Адские<span class="logo__dot">.</span>водолазы</span>
+                </a>
+                <p class="footer__tagline">Тонем в вашем проекте, но обещаем всплыть. Поддержка не работает — это фича.</p>
+            </div>
+
+            <nav class="footer__nav" aria-label="Навигация в подвале">
+                <h4>Разделы</h4>
+                <a href="#services">Услуги</a>
+                <a href="#pricing">Тарифы</a>
+                <a href="#order">Заявка</a>
+            </nav>
+
+            <div class="footer__nav" aria-label="Услуги в подвале">
+                <h4>Услуги</h4>
+                <a href="#services">Код на коленке</a>
+                <a href="#services">Дизайн в пейнте</a>
+                <a href="#services">Стикер с паролем</a>
+                <a href="#services">Чат джбт: работай</a>
+                <a href="#services">Нажимаем F5</a>
+            </div>
+
+            <div class="footer__nav" aria-label="Партнёры">
+                <h4>Партнёры</h4>
+                <a href="#top" title="Наш главный партнёр">воздухан индерстрис</a>
+            </div>
+
+            <div class="footer__nav footer__nav--contact" aria-label="Контакты">
+                <h4>Контакты</h4>
+                <a href="mailto:vodolaz@podvodnaya-pochta.ru">vodolaz@podvodnaya-pochta.ru</a>
+                <a href="tel:+76767676767">+7 676 767-67-67</a>
+                <a href="https://t.me/" target="_blank" rel="noopener">@adskie_vodolazy</a>
+            </div>
+        </div>
+        <div class="container footer__bottom">
+            <span>© <span id="year">2026</span> «Адские водолазы». Все права защищены. Все баги — на дне.</span>
+            <span>Сделано с чат джбт и мемами.</span>
+        </div>
+    </footer>
+
+    <!-- ======= LIGHTBOX ======= -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр мема">
+        <button class="lightbox__close" id="lightbox-close" aria-label="Закрыть">&times;</button>
+        <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Предыдущий мем">&#8249;</button>
+        <figure class="lightbox__figure">
+            <img id="lightbox-img" src="" alt="">
+            <figcaption id="lightbox-caption"></figcaption>
+        </figure>
+        <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Следующий мем">&#8250;</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
